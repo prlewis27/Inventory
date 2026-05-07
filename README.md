@@ -1,2 +1,2 @@
-# Inventory
-Apps for business' to upkeep inventory
+# Inventory Management App
+This Inventory Management entry tool is a Python-based application designed specifically to help you quickly add new stock items to your records. The app provides a straightforward interface where you can seamlessly input new data through a dedicated entry window. It utilizes a structured .json database to maintain data integrity, capturing essential details such as item names, current stock levels, costs, and specific storage locations chosen from a standardized dropdown menu. By automating data type conversion and employing reliable file-handling methods, the application ensures every new entry is formatted correctly for a clean and consistent inventory record.
